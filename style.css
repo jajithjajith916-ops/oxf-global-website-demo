@@ -48,3 +48,7 @@
 .leadership{padding-top:100px;padding-bottom:105px;background:#e8e4da;display:grid;grid-template-columns:.9fr 1.1fr;gap:9%;align-items:center}.leadership-photo{max-width:430px;position:relative}.leadership-photo img{width:100%;height:490px;object-fit:cover;object-position:center 24%}.leadership-photo>span{display:block;margin-top:10px;font-size:8px;letter-spacing:.15em;color:#747b70}.leadership-copy h2{font:500 clamp(45px,5.5vw,70px)/1.03 var(--display);letter-spacing:-.07em;margin:0 0 21px}.leadership-copy h2 em{font-family:var(--serif);font-weight:400;color:#87734f}.leadership-copy>.body-copy{max-width:390px;margin:0 0 25px}.leader-title{border-top:1px solid #c9c6bb;padding-top:16px}.leader-title span{font-size:9px;letter-spacing:.16em;color:#6c716c;font-weight:700}
 @media(max-width:900px){.leadership{gap:6%;padding-top:78px;padding-bottom:82px}.leadership-photo img{height:420px}}
 @media(max-width:640px){.leadership{grid-template-columns:1fr;gap:30px;padding-top:68px;padding-bottom:72px}.leadership-photo{max-width:100%}.leadership-photo img{height:420px;object-position:center 22%}.leadership-copy h2{font-size:clamp(43px,12vw,54px)}.leadership-copy>.body-copy{font-size:11px}}
+
+
+/* Company-supplied yarn image for the homepage product card */
+.product-card.yarn{background-image:url('images/yarn-card.jpg')}
